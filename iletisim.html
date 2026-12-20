@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="highNlofty iletişim bilgileri.">
+    <title>İletişim — highNlofty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/hnl_favicon.png">
+</head>
+<body>
+    <input type="checkbox" id="dil-sec" class="gizli-input">
+    <input type="checkbox" id="tema-sec" class="gizli-input">
+
+    <div class="sayfa">
+        <header id="ust-kisim">
+            <div class="kapsayici ust-icerik">
+                <a href="index.html" class="logo">
+                    <img src="images/hnl_logo.png" alt="hNl logo" class="logo-img">
+                    <span class="logo-yazi">high<strong>N</strong>lofty</span>
+                </a>
+
+                <nav id="ana-menu">
+                    <ul class="menu-liste">
+                    <li><a href="index.html" class="menu-link"><span class="tr">Ana Sayfa</span><span class="en">Home</span></a></li>
+                    <li><a href="yayinlar.html" class="menu-link"><span class="tr">Yayınlar</span><span class="en">Releases</span></a></li>
+                    <li><a href="sanatcilar.html" class="menu-link"><span class="tr">Sanatçılar</span><span class="en">Artists</span></a></li>
+                    <li><a href="produktorler.html" class="menu-link"><span class="tr">Prodüktörler</span><span class="en">Producers</span></a></li>
+                    <li><a href="hakkimizda.html" class="menu-link"><span class="tr">Hakkımızda</span><span class="en">About</span></a></li>
+                    <li><a href="iletisim.html" class="menu-link aktif"><span class="tr">İletişim</span><span class="en">Contact</span></a></li>
+                    <li><a href="demo.html" class="menu-demo">Demo</a></li>
+                    </ul>
+                </nav>
+
+                <div class="ust-araclar">
+                    <label for="dil-sec" class="arac-btn" title="Dil / Language">
+                        <span class="tr">EN</span>
+                        <span class="en">TR</span>
+                    </label>
+                    <label for="tema-sec" class="arac-btn" title="Tema / Theme">
+                        <span class="ikon-koyu">&#9788;</span>
+                        <span class="ikon-acik">&#9790;</span>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="sayfa-baslik">
+                <div class="kapsayici">
+                    <span class="kucuk-baslik"><span class="tr">İletişim</span><span class="en">Contact</span></span>
+                    <h1><span class="tr">Bize Ulaş</span><span class="en">Get in Touch</span></h1>
+                    <p><span class="tr">Booking, sync, basın, genel.</span><span class="en">Booking, sync, press, general.</span></p>
+                </div>
+            </section>
+
+            <section class="bolum">
+                <div class="kapsayici iki-sutun">
+                    <form id="iletisim-formu" class="form-kutu" action="mailto:info@highnlofty.com" method="POST" enctype="text/plain">
+                        <h2><span class="tr">İletişim Formu</span><span class="en">Contact Form</span></h2>
+                        <p class="form-aciklama"><span class="tr">Formu doldur, mesajını düzenli şekilde e-posta uygulamanda hazırlayalım.</span><span class="en">Fill out the form and we'll prepare your message neatly in your email app.</span></p>
+                        <hr>
+
+                        <div class="form-ikili">
+                            <div class="form-grup">
+                                <label for="iletisim-ad"><span class="tr">Ad Soyad *</span><span class="en">Full Name *</span></label>
+                                <input type="text" id="iletisim-ad" name="ad_soyad" placeholder="Adınız Soyadınız" required>
+                            </div>
+                            <div class="form-grup">
+                                <label for="iletisim-email"><span class="tr">E-posta *</span><span class="en">Email *</span></label>
+                                <input type="email" id="iletisim-email" name="email" placeholder="ornek@mail.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-ikili">
+                            <div class="form-grup">
+                                <label for="iletisim-telefon"><span class="tr">Telefon</span><span class="en">Phone</span></label>
+                                <input type="tel" id="iletisim-telefon" name="telefon" placeholder="+90 5XX XXX XX XX">
+                            </div>
+                            <div class="form-grup">
+                                <label for="iletisim-kurum"><span class="tr">Sanatçı / Kurum</span><span class="en">Artist / Company</span></label>
+                                <input type="text" id="iletisim-kurum" name="kurum" placeholder="Opsiyonel / Optional">
+                            </div>
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="iletisim-konu"><span class="tr">Konu *</span><span class="en">Subject *</span></label>
+                            <select id="iletisim-konu" name="konu" required>
+                                <option value="Genel Bilgi">Genel Bilgi / General Inquiry</option>
+                                <option value="Sanatçı İş Birliği">Sanatçı İş Birliği / Artist Collaboration</option>
+                                <option value="Menajerlik ve Konser (Booking)">Menajerlik &amp; Konser (Booking)</option>
+                                <option value="Lisans ve Sync">Lisans &amp; Sync / Licensing &amp; Sync</option>
+                                <option value="Basın ve Medya">Basın &amp; Medya / Press &amp; Media</option>
+                                <option value="Prodüksiyon ve Stüdyo">Prodüksiyon &amp; Stüdyo / Production &amp; Studio</option>
+                                <option value="Telif ve Dağıtım">Telif &amp; Dağıtım / Rights &amp; Distribution</option>
+                            </select>
+                        </div>
+
+                        <div class="form-grup">
+                            <label for="iletisim-mesaj"><span class="tr">Mesaj *</span><span class="en">Message *</span></label>
+                            <textarea id="iletisim-mesaj" name="mesaj" placeholder="Kısaca talebini veya projeni yaz..." required></textarea>
+                        </div>
+
+                        <div class="onay-satir">
+                            <input type="checkbox" id="iletisim-onay" name="onay" required>
+                            <label for="iletisim-onay"><span class="tr">Bu mesaj üzerinden benimle e-posta ile iletişime geçilmesini onaylıyorum.</span><span class="en">I agree to be contacted via email regarding this message.</span></label>
+                        </div>
+
+                        <div class="form-butonlar">
+                            <button type="submit" class="buton buton-ana"><span class="tr">Gönder</span><span class="en">Send</span></button>
+                            <button type="reset" class="buton buton-cerceve"><span class="tr">Temizle</span><span class="en">Clear</span></button>
+                        </div>
+                    </form>
+
+                    <aside class="bilgi-panel">
+                        <h2>highNlofty Records</h2>
+                        <ul class="bilgi-liste">
+                            <li><strong><span class="tr">Genel</span><span class="en">General</span>:</strong> <a href="mailto:info@highnlofty.com" class="link">info@highnlofty.com</a></li>
+                            <li><strong>Demo:</strong> <a href="mailto:demos@highnlofty.com" class="link">demos@highnlofty.com</a></li>
+                            <li><strong><span class="tr">Kurucu</span><span class="en">Founder</span>:</strong> <a href="mailto:loftyy@highnlofty.com" class="link">loftyy@highnlofty.com</a></li>
+                        </ul>
+                        <hr>
+                        <a href="demo.html" class="buton buton-cerceve"><span class="tr">Demo Gönder →</span><span class="en">Submit Demo →</span></a>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer id="alt-kisim">
+            <div class="kapsayici alt-grid">
+                <div>
+                    <h3 class="alt-baslik alt-marka"><img src="images/hnl_logo.png" alt="hNl" class="alt-logo-img"><span>high<strong>N</strong>lofty</span></h3>
+                    <p class="alt-yazi yer-tutucu"><span class="tr">ikon olanların tercihi..</span><span class="en">The choice of icons..</span></p>
+                </div>
+                <div>
+                    <h3 class="alt-baslik"><span class="tr">Sayfalar</span><span class="en">Pages</span></h3>
+                    <ul class="alt-liste">
+                        <li><a href="yayinlar.html"><span class="tr">Yayınlar</span><span class="en">Releases</span></a></li>
+                        <li><a href="sanatcilar.html"><span class="tr">Sanatçılar</span><span class="en">Artists</span></a></li>
+                        <li><a href="produktorler.html"><span class="tr">Prodüktörler</span><span class="en">Producers</span></a></li>
+                        <li><a href="demo.html"><span class="tr">Demo Gönder</span><span class="en">Submit Demo</span></a></li>
+                        <li><a href="iletisim.html"><span class="tr">İletişim</span><span class="en">Contact</span></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="alt-baslik"><span class="tr">Mail</span><span class="en">Email</span></h3>
+                    <p class="alt-yazi">
+                        <a href="mailto:info@highnlofty.com" class="link">info@highnlofty.com</a><br>
+                        <a href="mailto:demos@highnlofty.com" class="link">demos@highnlofty.com</a>
+                    </p>
+                </div>
+            </div>
+            <hr class="alt-cizgi">
+            <div class="kapsayici alt-son">
+                <p>&copy; 2026 highNlofty Records</p>
+            </div>
+        </footer>
+    </div>
+    <script src="js/ayarlar.js"></script>
+</body>
+</html>

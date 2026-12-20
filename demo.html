@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="highNlofty demo gönderim sayfası.">
+    <title>Demo Gönder — highNlofty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/hnl_favicon.png">
+</head>
+<body>
+    <input type="checkbox" id="dil-sec" class="gizli-input">
+    <input type="checkbox" id="tema-sec" class="gizli-input">
+
+    <div class="sayfa">
+        <header id="ust-kisim">
+            <div class="kapsayici ust-icerik">
+                <a href="index.html" class="logo">
+                    <img src="images/hnl_logo.png" alt="hNl logo" class="logo-img">
+                    <span class="logo-yazi">high<strong>N</strong>lofty</span>
+                </a>
+
+                <nav id="ana-menu">
+                    <ul class="menu-liste">
+                    <li><a href="index.html" class="menu-link"><span class="tr">Ana Sayfa</span><span class="en">Home</span></a></li>
+                    <li><a href="yayinlar.html" class="menu-link"><span class="tr">Yayınlar</span><span class="en">Releases</span></a></li>
+                    <li><a href="sanatcilar.html" class="menu-link"><span class="tr">Sanatçılar</span><span class="en">Artists</span></a></li>
+                    <li><a href="produktorler.html" class="menu-link"><span class="tr">Prodüktörler</span><span class="en">Producers</span></a></li>
+                    <li><a href="hakkimizda.html" class="menu-link"><span class="tr">Hakkımızda</span><span class="en">About</span></a></li>
+                    <li><a href="iletisim.html" class="menu-link"><span class="tr">İletişim</span><span class="en">Contact</span></a></li>
+                    <li><a href="demo.html" class="menu-demo aktif">Demo</a></li>
+                    </ul>
+                </nav>
+
+                <div class="ust-araclar">
+                    <label for="dil-sec" class="arac-btn" title="Dil / Language">
+                        <span class="tr">EN</span>
+                        <span class="en">TR</span>
+                    </label>
+                    <label for="tema-sec" class="arac-btn" title="Tema / Theme">
+                        <span class="ikon-koyu">&#9788;</span>
+                        <span class="ikon-acik">&#9790;</span>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="sayfa-baslik">
+                <div class="kapsayici">
+                    <span class="kucuk-baslik">A&amp;R</span>
+                    <h1><span class="tr">Demo Gönder</span><span class="en">Submit Demo</span></h1>
+                    <p class="yer-tutucu"><span class="tr">Fikirlerinizi ve Projelerinizi bizimle paylaşın!!</span><span class="en">Share your ideas and projects with us.</span></p>
+                </div>
+            </section>
+
+            <section class="bolum">
+                <div class="kapsayici iki-sutun">
+                    <form id="demo-formu" class="form-kutu" action="mailto:demos@highnlofty.com" method="POST" enctype="text/plain">
+                        <h2><span class="tr">Demo Formu</span><span class="en">Demo Form</span></h2>
+                        <hr>
+                        <div class="form-ikili">
+                            <div class="form-grup">
+                                <label for="demo-sanatci"><span class="tr">Sanatçı Adı</span><span class="en">Artist Name</span></label>
+                                <input type="text" id="demo-sanatci" name="sanatci" required>
+                            </div>
+                            <div class="form-grup">
+                                <label for="demo-email">Email</label>
+                                <input type="email" id="demo-email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-ikili">
+                            <div class="form-grup">
+                                <label for="demo-parca"><span class="tr">Parça Adı</span><span class="en">Track Title</span></label>
+                                <input type="text" id="demo-parca" name="parca" required>
+                            </div>
+                            <div class="form-grup">
+                                <label for="demo-tur"><span class="tr">Tür</span><span class="en">Genre</span></label>
+                                <select id="demo-tur" name="tur" required>
+                                    <option value="rap-trap">Rap / Trap</option>
+                                    <option value="alt-rnb">Alternative R&amp;B</option>
+                                    <option value="alt-rock">Alternative Rock</option>
+                                    <option value="nu-metal">Nu-Metal</option>
+                                    <option value="hard-rock">Hard Rock</option>
+                                    <option value="ambient">Ambient</option>
+                                    <option value="chillout">Chillout</option>
+                                    <option value="downtempo">Downtempo</option>
+                                    <option value="new-ag">New Age</option>
+                                    <option value="dark-ambient">Dark Ambient</option>
+                                    <option value="angelcore">Angelcore</option>
+                                    
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-ikili">
+                            <div class="form-grup">
+                                <label for="demo-link">SoundCloud / Drive / Dropbox</label>
+                                <input type="url" id="demo-link" name="link" placeholder="https://" required>
+                            </div>
+                        </div>
+                        <div class="form-grup">
+                            <label for="demo-not"><span class="tr">Not</span><span class="en">Note</span></label>
+                            <textarea id="demo-not" name="not"></textarea>
+                        </div>
+                        <div class="onay-satir">
+                            <input type="checkbox" id="demo-onay" name="onay" required>
+                            <label for="demo-onay"><span class="tr">Parça yayınlanmamıştır ve başka herhangi bir şirkete gönderilmemiştir.</span><span class="en">Track is unreleased and has not been submitted to any other label.</span></label>
+                        </div>
+                        <button type="submit" class="buton buton-ana"><span class="tr">Gönder</span><span class="en">Submit</span></button>
+                    </form>
+
+                    <aside class="bilgi-panel">
+                        <h2><span class="tr">Önemli Notlar</span><span class="en">Important Notes</span></h2>
+                        <ul class="duz-liste">
+                            <li><span class="tr">Yalnızca yayınlanmamış parçalar kabul edilir.</span><span class="en">Only unreleased works will be accepted.</span></li>
+                            <li><span class="tr">Özel link veya MP3/WAV.</span><span class="en">Private link or MP3/WAV.</span></li>
+                            <li><span class="tr">En fazla 2 parça.</span><span class="en">Max 2 tracks.</span></li>
+                        </ul>
+                        <hr>
+                        <h3><span class="tr">Başvuru Adımları</span><span class="en">How to Submit</span></h3>
+                        <ol class="duz-liste">
+                            <li><span class="tr">Formdaki tüm zorunlu alanları doldur.</span><span class="en">Fill in all required fields.</span></li>
+                            <li><span class="tr">Yayınlanmamış demo bağlantını ekle.</span><span class="en">Add your unreleased demo link.</span></li>
+                            <li><span class="tr">Gönder'e basıp e-postanı onayla.</span><span class="en">Click Submit and send your email.</span></li>
+                        </ol>
+                        <hr>
+                        <p><em><span class="tr">Mail yoluyla demonu gönder!! -</span><span class="en">Submit your demo via email! -</span></em> <a href="mailto:demos@highnlofty.com" class="link">demos@highnlofty.com</a></p>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer id="alt-kisim">
+            <div class="kapsayici alt-grid">
+                <div>
+                    <h3 class="alt-baslik alt-marka"><img src="images/hnl_logo.png" alt="hNl" class="alt-logo-img"><span>high<strong>N</strong>lofty</span></h3>
+                    <p class="alt-yazi yer-tutucu"><span class="tr">ikon olanların tercihi..</span><span class="en">The choice of those who are icons..</span></p>
+                </div>
+                <div>
+                    <h3 class="alt-baslik"><span class="tr">Sayfalar</span><span class="en">Pages</span></h3>
+                    <ul class="alt-liste">
+                        <li><a href="yayinlar.html"><span class="tr">Yayınlar</span><span class="en">Releases</span></a></li>
+                        <li><a href="sanatcilar.html"><span class="tr">Sanatçılar</span><span class="en">Artists</span></a></li>
+                        <li><a href="produktorler.html"><span class="tr">Prodüktörler</span><span class="en">Producers</span></a></li>
+                        <li><a href="demo.html"><span class="tr">Demo Gönder</span><span class="en">Submit Demo</span></a></li>
+                        <li><a href="iletisim.html"><span class="tr">İletişim</span><span class="en">Contact</span></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="alt-baslik"><span class="tr">Mail</span><span class="en">Email</span></h3>
+                    <p class="alt-yazi">
+                        <a href="mailto:info@highnlofty.com" class="link">info@highnlofty.com</a><br>
+                        <a href="mailto:demos@highnlofty.com" class="link">demos@highnlofty.com</a>
+                    </p>
+                </div>
+            </div>
+            <hr class="alt-cizgi">
+            <div class="kapsayici alt-son">
+                <p>&copy; 2026 highNlofty Records</p>
+            </div>
+        </footer>
+    </div>
+    <script src="js/ayarlar.js"></script>
+</body>
+</html>
